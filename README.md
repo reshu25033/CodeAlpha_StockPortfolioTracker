@@ -21,8 +21,9 @@ This program helps users calculate their total stock investment by entering stoc
 1. Download or clone this repository.
 2. Open the project folder.
 3. Run the following command:
-
+```
 python app.py
+```
 
 ## Project Structure
 - app.py - Main Python program
