@@ -19,7 +19,7 @@ for stock in stock_prices:
     print(stock, "- $", stock_prices[stock])
 
 while True:
-    name = input("\nEnter stock name (or done): ").upper()
+    name = input("\nEnter stock name (or done): ").strip().upper()
 
     if name == "DONE":
         break
@@ -61,5 +61,6 @@ with open("portfolio.csv", "w", newline="") as file:
 
     writer.writerow(["Stock", "Quantity", "Price", "Investment"])
     writer.writerows(my_stocks)
+    writer.writerow(["Total", "", "", total])
 
 print("\nPortfolio saved successfully!")
